@@ -1,0 +1,117 @@
+.strength-meter {
+  background-color: var(--olive-drab);
+  color: var(--aged-paper);
+  padding: 3rem 0;
+  border-top: 3px solid var(--brass);
+  border-bottom: 3px solid var(--brass);
+}
+
+.strength-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.strength-header h2 {
+  color: var(--aged-paper);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  margin-bottom: 0.5rem;
+}
+
+.strength-subtitle {
+  font-family: var(--font-typewriter);
+  font-size: 0.85rem;
+  color: var(--khaki);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.strength-display {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.strength-loading,
+.strength-error {
+  text-align: center;
+  padding: 2rem;
+  font-family: var(--font-typewriter);
+  color: var(--khaki);
+}
+
+.strength-loading p,
+.strength-error p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+.strength-error a {
+  color: var(--aged-paper);
+  text-decoration: underline;
+}
+
+.strength-content {
+  text-align: center;
+  padding: 2rem;
+  background-color: rgba(44, 24, 16, 0.3);
+  border: 2px solid var(--brass);
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.strength-number {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  color: var(--aged-paper);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.strength-label {
+  font-family: var(--font-typewriter);
+  font-size: 0.9rem;
+  color: var(--khaki);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.strength-bar {
+  height: 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 2px solid var(--brass);
+  margin: 1.5rem 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.strength-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--brass) 0%, var(--khaki) 100%);
+  transition: width 2s ease-out;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 0.5rem;
+}
+
+.strength-note {
+  font-family: var(--font-typewriter);
+  font-size: 0.8rem;
+  color: var(--khaki-light);
+  margin-top: 1rem;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .strength-meter {
+    padding: 2rem 0;
+  }
+
+  .strength-number {
+    font-size: 2.5rem;
+  }
+
+  .strength-content {
+    padding: 1.5rem;
+  }
+}

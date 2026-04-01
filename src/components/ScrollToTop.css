@@ -1,0 +1,41 @@
+.scroll-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 100;
+  width: 50px;
+  height: 50px;
+  background-color: var(--olive-drab);
+  color: var(--aged-paper);
+  border: 2px solid var(--brass);
+  font-size: 1.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+}
+
+.scroll-to-top:hover {
+  background-color: var(--olive-dark);
+  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.4);
+  transform: translate(-2px, -2px);
+}
+
+.scroll-to-top:active {
+  box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+  transform: translate(1px, 1px);
+}
+
+@media (max-width: 768px) {
+  .scroll-to-top {
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+  }
+}

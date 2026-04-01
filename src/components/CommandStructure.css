@@ -1,0 +1,149 @@
+.command-structure {
+  background-color: var(--aged-paper);
+  padding: 3rem 0;
+}
+
+.command-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.command-header .stamp {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--sepia-mid);
+  border: 2px solid var(--sepia-mid);
+  padding: 3px 10px;
+  margin-bottom: 1rem;
+  transform: rotate(-8deg);
+}
+
+.command-header h2 {
+  margin-bottom: 1rem;
+}
+
+.command-header p {
+  font-family: var(--font-typewriter);
+  color: var(--sepia-mid);
+  font-size: 0.95rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.command-table-banner {
+  position: relative;
+  height: 250px;
+  margin: 2rem 0 3rem;
+  background-size: cover;
+  background-position: center;
+  border: 3px double var(--sepia-mid);
+  overflow: hidden;
+}
+
+.command-table-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(85, 107, 47, 0.5) 0%, rgba(44, 24, 16, 0.6) 100%);
+}
+
+.command-table-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--aged-paper);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  letter-spacing: 0.15em;
+}
+
+.branches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.branch-card {
+  background-color: var(--aged-paper-dark);
+  border: 2px solid var(--sepia-mid);
+  padding: 1.75rem;
+  position: relative;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.branch-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0 rgba(0, 0, 0, 0.25);
+}
+
+.branch-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.branch-callsign {
+  display: inline-block;
+  font-family: var(--font-typewriter);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border: 1.5px solid;
+  padding: 2px 8px;
+  margin-bottom: 0.75rem;
+}
+
+.branch-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+.branch-role {
+  font-family: var(--font-typewriter);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--sepia-mid);
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed var(--khaki);
+}
+
+.branch-description {
+  font-family: var(--font-typewriter);
+  font-size: 0.9rem;
+  color: var(--sepia-dark);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.branch-footer {
+  border-top: 2px solid;
+  padding-top: 0.75rem;
+  text-align: right;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .branches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .command-table-banner {
+    height: 180px;
+  }
+
+  .command-table-text {
+    font-size: 1.2rem;
+  }
+
+  .branch-card {
+    padding: 1.5rem;
+  }
+}

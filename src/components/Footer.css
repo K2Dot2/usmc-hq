@@ -1,0 +1,106 @@
+.footer {
+  background-color: var(--olive-drab);
+  color: var(--aged-paper);
+  border-top: 4px solid var(--brass);
+  padding: 3rem 0 1.5rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.footer-section h4 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--aged-paper);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--brass);
+  padding-bottom: 0.5rem;
+}
+
+.footer-section p {
+  font-family: var(--font-typewriter);
+  font-size: 0.9rem;
+  color: var(--khaki-light);
+  line-height: 1.8;
+  margin: 0.5rem 0;
+}
+
+.footer-motto {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--brass);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section li {
+  margin: 0.5rem 0;
+}
+
+.footer-section a {
+  font-family: var(--font-typewriter);
+  font-size: 0.9rem;
+  color: var(--khaki-light);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-section a:before {
+  content: '▶';
+  font-size: 0.6rem;
+  color: var(--brass);
+}
+
+.footer-section a:hover {
+  color: var(--aged-paper);
+}
+
+.footer-divider {
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--brass), transparent);
+  margin: 2rem 0;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-family: var(--font-typewriter);
+  font-size: 0.8rem;
+  color: var(--khaki);
+  margin: 0.5rem 0;
+  letter-spacing: 0.05em;
+}
+
+.footer-disclaimer {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer {
+    padding: 2rem 0 1rem;
+  }
+}
